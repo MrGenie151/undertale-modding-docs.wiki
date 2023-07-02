@@ -1,2 +1,2 @@
 These docs were built so anyone could contribute to the documentation.
-For information on how to format pages on these docs, please visit the "Writing a Page" Guide (COMING SOON).
+For information on how to format pages on these docs, please visit the ["Writing a Page" Guide](https://github.com/MrGenie151/undertale-modding-docs/wiki/Writing-a-Page).
