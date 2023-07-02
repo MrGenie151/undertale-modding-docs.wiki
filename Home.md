@@ -1,4 +1,4 @@
-# Welcome to the Undertale-Modding-Docs!
+# Welcome to the Undertale Modding Docs!
 
 A documentation for modding the hit 2015 game Undertale, built in Gamemaker Studio, and modded using UndertaleModTool!
 
